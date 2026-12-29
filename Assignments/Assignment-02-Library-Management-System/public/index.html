@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">L</div>
+        <div>
+          <h1>Athenaeum Library</h1>
+          <p class="subtitle">Book Catalog &amp; Circulation Desk</p>
+        </div>
+      </div>
+      <button id="openAddBtn" class="btn btn-primary">+ Add New Book</button>
+    </header>
+
+    <section class="stats-grid" aria-label="Library overview">
+      <article class="stat-card">
+        <span class="stat-label">Total Books</span>
+        <strong id="statTotal" class="stat-value">0</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Available</span>
+        <strong id="statAvailable" class="stat-value accent-green">0</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Issued</span>
+        <strong id="statIssued" class="stat-value accent-amber">0</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Categories</span>
+        <strong id="statCategories" class="stat-value">0</strong>
+      </article>
+    </section>
+
+    <section class="toolbar">
+      <input
+        id="searchInput"
+        type="search"
+        class="search-input"
+        placeholder="Search by title, author, category, or ISBN..."
+        aria-label="Search books"
+      />
+      <select id="statusFilter" class="select-input" aria-label="Filter by status">
+        <option value="">All Statuses</option>
+        <option value="Available">Available</option>
+        <option value="Issued">Issued</option>
+      </select>
+    </section>
+
+    <section class="table-card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Title &amp; ISBN</th>
+              <th>Author</th>
+              <th>Category</th>
+              <th>Year</th>
+              <th>Status</th>
+              <th class="actions-col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="booksBody">
+            <tr>
+              <td colspan="7" class="empty-cell">Loading books...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- Add / Edit Modal -->
+  <div id="bookModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modalTitle">Add New Book</h2>
+        <button id="closeModalBtn" class="icon-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="bookForm">
+        <input type="hidden" id="bookId" />
+        <div class="form-grid">
+          <label class="field full">
+            <span>Book Title *</span>
+            <input type="text" id="title" required placeholder="e.g., Clean Architecture" />
+          </label>
+          <label class="field">
+            <span>Author *</span>
+            <input type="text" id="author" required placeholder="e.g., Robert C. Martin" />
+          </label>
+          <label class="field">
+            <span>Category *</span>
+            <input type="text" id="category" required placeholder="e.g., Programming" />
+          </label>
+          <label class="field">
+            <span>ISBN</span>
+            <input type="text" id="isbn" placeholder="e.g., 978-0134494166" />
+          </label>
+          <label class="field">
+            <span>Publication Year</span>
+            <input type="number" id="year" min="1000" max="2100" placeholder="2025" />
+          </label>
+          <label class="field full">
+            <span>Status</span>
+            <select id="status">
+              <option value="Available">Available</option>
+              <option value="Issued">Issued</option>
+            </select>
+          </label>
+        </div>
+        <div class="modal-footer">
+          <button type="button" id="cancelBtn" class="btn btn-ghost">Cancel</button>
+          <button type="submit" id="saveBtn" class="btn btn-primary">Save Book</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

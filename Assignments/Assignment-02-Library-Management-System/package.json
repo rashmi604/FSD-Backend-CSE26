@@ -1,0 +1,13 @@
+{
+  "name": "assignment-02-library-management-system",
+  "version": "1.0.0",
+  "description": "Assignment 2: Full-stack Library Management System using HTML, CSS, JavaScript, Node.js, and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
