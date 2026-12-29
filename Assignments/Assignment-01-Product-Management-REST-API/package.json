@@ -1,0 +1,13 @@
+{
+  "name": "assignment-01-product-management-rest-api",
+  "version": "1.0.0",
+  "description": "Assignment 1: Complete Product Management REST API using Node.js and Express.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
