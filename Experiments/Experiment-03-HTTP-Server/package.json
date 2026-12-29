@@ -1,0 +1,10 @@
+{
+  "name": "experiment-03-http-server",
+  "version": "1.0.0",
+  "description": "Experiment 3: Basic HTTP server using http.createServer() responding with Hello World, headers, and status code",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC"
+}
