@@ -1,0 +1,14 @@
+{
+  "name": "experiment-08-mongodb-crud",
+  "version": "1.0.0",
+  "description": "Experiment 8: Insert, find (>20), update ($set), and delete operations on studentDB.students",
+  "main": "crud.js",
+  "scripts": {
+    "start": "node crud.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "mongodb": "^6.20.0"
+  }
+}
