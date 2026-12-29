@@ -1,0 +1,14 @@
+{
+  "name": "experiment-05-node-rest-routes",
+  "version": "1.0.0",
+  "description": "Experiment 5: Handle GET, POST, PUT, DELETE routes in Node.js (Express and raw HTTP)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "http": "node http-server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
