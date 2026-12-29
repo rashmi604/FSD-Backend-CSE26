@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Express FS Server</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    nav { background: #1e293b; padding: 1rem 2rem; display: flex; gap: 1.5rem; }
+    nav a { color: #e2e8f0; text-decoration: none; font-weight: 500; }
+    nav a.active, nav a:hover { color: #38bdf8; }
+    main { max-width: 720px; margin: 4rem auto; padding: 2rem; background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08); }
+    h1 { margin-top: 0; color: #0f172a; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about" class="active">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+  <main>
+    <h1>About Us</h1>
+    <p>This project demonstrates how to combine <strong>Express.js routing</strong> with the Node.js <strong>File System (<code>fs</code>)</strong> module for B.Tech III Semester — FSD Workshop-I (25VA351).</p>
+    <ul>
+      <li><code>/</code> serves <code>views/home.html</code></li>
+      <li><code>/about</code> serves <code>views/about.html</code></li>
+      <li><code>/contact</code> serves <code>views/contact.html</code></li>
+    </ul>
+  </main>
+</body>
+</html>
