@@ -1,0 +1,16 @@
+{
+  "name": "experiment-10-github-ready-project",
+  "version": "1.0.0",
+  "description": "Experiment 10: Clean, GitHub-ready MongoDB + Express.js REST API with proper README.md, .gitignore, and MVC folder structure",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "mongoose": "^8.24.15"
+  }
+}
